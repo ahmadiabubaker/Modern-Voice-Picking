@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"d:/Modern Voice Picking/backend/app/routers\" \"d:/Modern Voice Picking/backend/app/models\" \"d:/Modern Voice Picking/backend/app/services\" \"d:/Modern Voice Picking/backend/app/data\" \"d:/Modern Voice Picking/frontend/src\" \"d:/Modern Voice Picking/frontend/styles\" \"d:/Modern Voice Picking/frontend/assets/sounds\" \"d:/Modern Voice Picking/docs\")",
+      "Bash(pip install *)",
+      "Bash(python -c \"from app.services.wms_adapter import MockWMSAdapter; w = MockWMSAdapter\\(\\); print\\(f'Tasks loaded: {len\\(w.get_all_tasks\\(\\)\\)}'\\); t = w.get_current_task\\(\\); print\\(f'First task: {t.task_id} at {t.location.aisle}-{t.location.bay}'\\)\")",
+      "Bash(pip show *)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(python -m pip install pydantic fastapi uvicorn)",
+      "Bash(PYTHONPATH=\"d:/Modern Voice Picking/backend/libs\" python -c \"from app.services.wms_adapter import MockWMSAdapter; w = MockWMSAdapter\\(\\); print\\(f'Tasks loaded: {len\\(w.get_all_tasks\\(\\)\\)}'\\); t = w.get_current_task\\(\\); print\\(f'First task: {t.task_id} at {t.location.aisle}-{t.location.bay}'\\)\")",
+      "Bash(\"C:/Users/abuba/AppData/Local/Programs/Python/Python313/python.exe\" -c \"import pydantic; print\\(pydantic.__version__\\)\")",
+      "Bash(\"C:/Users/abuba/AppData/Local/Programs/Python/Python313/python.exe\" -c \"from app.services.wms_adapter import MockWMSAdapter; w = MockWMSAdapter\\(\\); print\\(f'Tasks loaded: {len\\(w.get_all_tasks\\(\\)\\)}'\\); t = w.get_current_task\\(\\); print\\(f'First task: {t.task_id} at {t.location.aisle}-{t.location.bay}'\\)\")",
+      "Bash(\"C:/Users/abuba/AppData/Local/Programs/Python/Python313/python.exe\" -m uvicorn app.main:app --host 0.0.0.0 --port 8000)",
+      "Bash(curl -s http://localhost:8000/api/tasks/current)",
+      "Bash(curl -s http://localhost:8000/api/tasks)",
+      "Bash(curl -s http://localhost:8000/)",
+      "Bash(C:/Users/abuba/AppData/Local/Programs/Python/Python313/python.exe -c ' *)",
+      "Bash(taskkill //F //IM uvicorn.exe)",
+      "Bash(taskkill //F //FI \"WINDOWTITLE eq uvicorn*\")",
+      "Bash(netstat -ano)",
+      "Bash(kill 12816)",
+      "PowerShell(Stop-Process -Id 12816 -Force)",
+      "Bash(\"C:/Users/abuba/AppData/Local/Programs/Python/Python313/python.exe\" -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --ssl-keyfile key.pem --ssl-certfile cert.pem)",
+      "Bash(curl -sk https://localhost:8000/api/tasks/current)"
+    ],
+    "additionalDirectories": [
+      "d:\\Modern Voice Picking\\backend\\app"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "locations": [
+    { "location_id": "LOC-A03", "aisle": "A", "bay": "03", "shelf": "1", "check_digit": "31", "zone": "DRY-1" },
+    { "location_id": "LOC-A07", "aisle": "A", "bay": "07", "shelf": "3", "check_digit": "58", "zone": "DRY-1" },
+    { "location_id": "LOC-B02", "aisle": "B", "bay": "02", "shelf": "2", "check_digit": "14", "zone": "DRY-1" },
+    { "location_id": "LOC-B14", "aisle": "B", "bay": "14", "shelf": "2", "check_digit": "47", "zone": "DRY-2" },
+    { "location_id": "LOC-B18", "aisle": "B", "bay": "18", "shelf": "1", "check_digit": "62", "zone": "DRY-2" },
+    { "location_id": "LOC-C05", "aisle": "C", "bay": "05", "shelf": "4", "check_digit": "23", "zone": "COOL-1" },
+    { "location_id": "LOC-C09", "aisle": "C", "bay": "09", "shelf": "1", "check_digit": "85", "zone": "COOL-1" },
+    { "location_id": "LOC-D11", "aisle": "D", "bay": "11", "shelf": "3", "check_digit": "39", "zone": "COOL-1" }
+  ],
+  "items": [
+    { "item_id": "ITM-1001", "sku": "SKU-1001", "description": "Organic Peanut Butter 16oz", "uom": "each", "fragile": false },
+    { "item_id": "ITM-1002", "sku": "SKU-1002", "description": "Whole Grain Pasta 1lb", "uom": "each", "fragile": false },
+    { "item_id": "ITM-1003", "sku": "SKU-1003", "description": "Extra Virgin Olive Oil 500ml", "uom": "each", "fragile": true },
+    { "item_id": "ITM-1004", "sku": "SKU-1004", "description": "Canned Black Beans 15oz", "uom": "each", "fragile": false },
+    { "item_id": "ITM-1005", "sku": "SKU-1005", "description": "Greek Yogurt 32oz", "uom": "each", "fragile": false },
+    { "item_id": "ITM-1006", "sku": "SKU-1006", "description": "Fresh Mozzarella 8oz", "uom": "each", "fragile": true },
+    { "item_id": "ITM-1007", "sku": "SKU-1007", "description": "Sparkling Water 12-pack", "uom": "case", "fragile": false },
+    { "item_id": "ITM-1008", "sku": "SKU-1008", "description": "Organic Baby Spinach 5oz", "uom": "each", "fragile": true }
+  ],
+  "orders": [
+    { "order_id": "ORD-2024-0847", "customer": "FreshMart #112", "priority": "high", "carton_id": "CTN-A1" },
+    { "order_id": "ORD-2024-0848", "customer": "GreenGrocer Downtown", "priority": "normal", "carton_id": "CTN-A2" },
+    { "order_id": "ORD-2024-0849", "customer": "Campus Cafe", "priority": "normal", "carton_id": "CTN-A3" }
+  ],
+  "pick_tasks": [
+    { "task_id": "T-001", "order_id": "ORD-2024-0847", "location_id": "LOC-A03", "item_id": "ITM-1001", "qty_requested": 3, "sequence": 1 },
+    { "task_id": "T-002", "order_id": "ORD-2024-0847", "location_id": "LOC-A07", "item_id": "ITM-1003", "qty_requested": 2, "sequence": 2 },
+    { "task_id": "T-003", "order_id": "ORD-2024-0847", "location_id": "LOC-B02", "item_id": "ITM-1002", "qty_requested": 5, "sequence": 3 },
+    { "task_id": "T-004", "order_id": "ORD-2024-0848", "location_id": "LOC-B14", "item_id": "ITM-1004", "qty_requested": 4, "sequence": 4 },
+    { "task_id": "T-005", "order_id": "ORD-2024-0848", "location_id": "LOC-B18", "item_id": "ITM-1007", "qty_requested": 1, "sequence": 5 },
+    { "task_id": "T-006", "order_id": "ORD-2024-0849", "location_id": "LOC-C05", "item_id": "ITM-1005", "qty_requested": 6, "sequence": 6 },
+    { "task_id": "T-007", "order_id": "ORD-2024-0849", "location_id": "LOC-C09", "item_id": "ITM-1008", "qty_requested": 3, "sequence": 7 },
+    { "task_id": "T-008", "order_id": "ORD-2024-0849", "location_id": "LOC-D11", "item_id": "ITM-1006", "qty_requested": 2, "sequence": 8 }
+  ]
+}

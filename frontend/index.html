@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Picking</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="state-bar" class="state-bar">
+        <div class="state-bar-inner">
+            <span id="mic-status" class="mic-status mic-idle">○ IDLE</span>
+            <span id="current-state" class="state-label">Ready</span>
+            <span id="zone" class="zone-label"></span>
+            <span id="progress" class="progress-label">0 / 0</span>
+        </div>
+        <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <section class="location-section">
+            <div id="location-display" class="location-display">Press START to begin</div>
+        </section>
+
+        <section class="item-section">
+            <div id="item-display" class="item-display"></div>
+        </section>
+
+        <section class="instruction-section">
+            <div id="instruction" class="instruction"></div>
+        </section>
+
+        <section class="transcript-section">
+            <div class="transcript-header">Transcript</div>
+            <div id="transcript-log" class="transcript-log"></div>
+        </section>
+    </main>
+
+    <footer class="controls">
+        <button id="btn-start" class="btn btn-start">▶ START</button>
+        <button id="btn-pause" class="btn btn-pause">⏸ PAUSE</button>
+        <button id="btn-help" class="btn btn-help">? HELP</button>
+        <button id="btn-reset" class="btn btn-reset">↺ RESET</button>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
